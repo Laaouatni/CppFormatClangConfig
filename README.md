@@ -1,4 +1,5 @@
 # CppFormatClangConfig
+![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/CppFormatClangConfig)
 
 A personal `.clang-format` configuration for formatting C++ code with **clang-format**. This repository was created as a practical companion to my Stack Overflow answer about prettifying C++ in Visual Studio Code:
 
